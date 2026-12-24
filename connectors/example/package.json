@@ -1,0 +1,11 @@
+{
+  "name": "arest-connectors-example",
+  "version": "0.1.0",
+  "private": true,
+  "kind": "app",
+  "description": "An example application over arest-connectors: one made-up mail service, how it is called and what is read from it.",
+  "dependencies": {
+    "arest-connectors": "file:.."
+  },
+  "license": "MIT"
+}

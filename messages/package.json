@@ -1,0 +1,9 @@
+{
+  "name": "arest-messages",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Messaging, even between two people: a Message, its body, when it was sent, the Chat it belongs to and its position there. Anything about an agent's universe of discourse -- what a message asserts, asks, requests or proposes, and its elementarization -- is the agents library's.",
+  "kind": "library",
+  "keywords": ["arest", "forml2", "library", "messages"],
+  "license": "MIT"
+}

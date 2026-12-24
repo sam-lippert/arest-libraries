@@ -1,0 +1,17 @@
+{
+  "name": "arest-identity",
+  "version": "0.1.0",
+  "private": true,
+  "description": "User identity and authentication for AREST: a User's profile (display Name, unique Username) and the Login Session lifecycle (log in, lock, unlock, log out), over the metamodel's User and the organizations library's App and Organization.",
+  "kind": "library",
+  "dependencies": {
+    "arest-organizations": "file:../organizations"
+  },
+  "keywords": [
+    "arest",
+    "forml2",
+    "library",
+    "identity"
+  ],
+  "license": "MIT"
+}

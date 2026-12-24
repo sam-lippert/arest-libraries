@@ -1,0 +1,52 @@
+# Messages
+
+## Description
+
+<!-- This library is messaging alone, even between two people: a Message, its body, when it was sent, the Chat it
+     belongs to and its position there. An email, a chat message and a reply are each a kind of Message, and a chat with an
+     agent is a kind of Chat, declared where its own vocabulary lives. What a message asserts, asks, requests or proposes,
+     and its elementarization by CSDP, is an agent's reading of it and lives in the agents library: without agents, a
+     person can work out what to do with a message on their own.
+
+     The `++` says that a federated fact is a derivation, cached and overridable: an application writes its own messages,
+     and a read of a mailbox adds the ones it reads, so a message a store holds wins for its key and a sync adds the ones
+     it does not hold. Message Body is not `Body`, which a law library has for a governmental body.
+
+     A message is what its sender wrote, sent once, so it has one Message Body and one Timestamp, and a
+     message a store holds keeps its own where a sync reads another. It belongs to one Chat, the messages that are
+     exchanged together, and has one Position, which no other message of that Chat has. Messaging orders by Position, and
+     not by which message a message answers: that relation is a ring whose acyclicity is checked only through its
+     transitive closure, and following it is a recursive derivation. Which message a mail answers is the
+     mail's In-Reply-To, read where mail is read. -->
+
+## Domain Metadata
+
+Domain 'messages' has Description 'Messaging, even between two people: a Message, its body, when it was sent, the Chat it belongs to and its position there.'.
+
+## Entity Types
+
+Message(.Message Id) is an entity type.
+Chat(.Chat Id) is an entity type.
+
+## Value Types
+
+Message Id is a value type.
+
+Chat Id is a value type.
+
+Message Body is a value type.
+
+## Fact Types
+
+Message has Message Body. ++
+  Each Message has at most one Message Body.
+Message has Timestamp. ++
+  Each Message has at most one Timestamp.
+
+Message belongs to Chat.
+  Each Message belongs to at most one Chat.
+  It is possible that more than one Message belongs to the same Chat.
+Message has Position.
+  Each Message has at most one Position.
+
+For each Chat and Position, at most one Message belongs to that Chat and has that Position.

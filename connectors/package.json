@@ -1,0 +1,15 @@
+{
+  "name": "arest-connectors",
+  "version": "0.1.0",
+  "private": true,
+  "description": "What connectors to common services share: the interface a mail connector fills, and the object types a service's documents are. Types and constraints only; example/ shows an application's instances.",
+  "kind": "library",
+  "keywords": [
+    "arest",
+    "forml2",
+    "library",
+    "connectors",
+    "federations"
+  ],
+  "license": "MIT"
+}

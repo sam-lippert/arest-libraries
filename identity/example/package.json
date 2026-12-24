@@ -1,0 +1,11 @@
+{
+  "name": "arest-identity-example",
+  "version": "0.1.0",
+  "private": true,
+  "kind": "app",
+  "description": "An example application over arest-identity: one root user, so that a fresh store has someone to log in.",
+  "dependencies": {
+    "arest-identity": "file:.."
+  },
+  "license": "MIT"
+}

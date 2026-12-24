@@ -1,0 +1,9 @@
+{
+  "name": "arest-organizations",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Organizations and deployed Apps: Organization, App, Generator, navigable Domains, and authorization granted to an Organization.",
+  "kind": "library",
+  "keywords": ["arest", "forml2", "library", "organizations", "apps"],
+  "license": "MIT"
+}
