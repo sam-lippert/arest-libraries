@@ -17,7 +17,10 @@
      exchanged together, and has one Position, which no other message of that Chat has. Messaging orders by Position, and
      not by which message a message answers: that relation is a ring whose acyclicity is checked only through its
      transitive closure, and following it is a recursive derivation. Which message a mail answers is the
-     mail's In-Reply-To, read where mail is read. -->
+     mail's In-Reply-To, read where mail is read.
+
+     The `+` says that an application may derive which Chat a Message belongs to, as a thread of mail does from what
+     each mail answers. A Message still belongs to one Chat, whether that was said or follows. -->
 
 ## Domain Metadata
 
@@ -35,6 +38,7 @@ Message Id is a value type.
 Chat Id is a value type.
 
 Message Body is a value type.
+  The data type of Message Body is largeText.
 
 ## Fact Types
 
@@ -43,7 +47,7 @@ Message has Message Body. ++
 Message has Timestamp. ++
   Each Message has at most one Timestamp.
 
-Message belongs to Chat.
+Message belongs to Chat. +
   Each Message belongs to at most one Chat.
   It is possible that more than one Message belongs to the same Chat.
 Message has Position.
