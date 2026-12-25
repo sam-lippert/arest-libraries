@@ -8,9 +8,10 @@
      and its elementarization by CSDP, is an agent's reading of it and lives in the agents library: without agents, a
      person can work out what to do with a message on their own.
 
-     The `++` says that a federated fact is a derivation, cached and overridable: an application writes its own messages,
-     and a read of a mailbox adds the ones it reads, so a message a store holds wins for its key and a sync adds the ones
-     it does not hold. Message Body is not `Body`, which a law library has for a governmental body.
+     An application that reads its messages from a mailbox marks their facts `++`: a federated fact is a derivation, cached
+     and overridable. It writes its own messages, and a read adds the ones it reads, so a message a store holds wins for
+     its key and a sync adds the ones it does not hold. Message Body is not `Body`, which a law library has for a
+     governmental body.
 
      A message is what its sender wrote, sent once, so it has one Message Body and one Timestamp, and a
      message a store holds keeps its own where a sync reads another. It belongs to one Chat, the messages that are
@@ -19,8 +20,8 @@
      transitive closure, and following it is a recursive derivation. Which message a mail answers is the
      mail's In-Reply-To, read where mail is read.
 
-     The `+` says that an application may derive which Chat a Message belongs to, as a thread of mail does from what
-     each mail answers. A Message still belongs to one Chat, whether that was said or follows. -->
+     An application may derive which Chat a Message belongs to, as a thread of mail does from what each mail answers, and
+     marks that fact type `+`. A Message still belongs to one Chat, whether that was said or follows. -->
 
 ## Domain Metadata
 
@@ -42,12 +43,14 @@ Message Body is a value type.
 
 ## Fact Types
 
-Message has Message Body. ++
+### Asserted here. An application that derives a message's text, time or chat from what it holds says the rule, and marks the
+### fact type there: a derived fact type has its rule.
+Message has Message Body.
   Each Message has at most one Message Body.
-Message has Timestamp. ++
+Message has Timestamp.
   Each Message has at most one Timestamp.
 
-Message belongs to Chat. +
+Message belongs to Chat.
   Each Message belongs to at most one Chat.
   It is possible that more than one Message belongs to the same Chat.
 Message has Position.

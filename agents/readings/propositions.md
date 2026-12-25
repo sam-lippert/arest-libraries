@@ -34,12 +34,13 @@ The data type of Statement is text.
 ###     constraint spans and some Fact that the store holds is of that Fact Type and plays the same
 ###     value at the roles that constraint spans and a different value at some role it does not.
 ### reflect:facts is read on demand, so no derivation can join to it yet, and FORML2 has no form for
-### "the store holds". Each is semi-derived: until its Implementation computes, the driver that reads
-### a Proposition asserts it as its judgment, recorded with the Completion that produced it.
+### "the store holds". No rule here derives either, so neither is marked derived: whoever reads a
+### Proposition asserts it as their judgment, recorded with the Completion that produced it. An application
+### that calculates one says the rule, and the rule's mark makes the fact type semi-derived there.
 ### Held and contradicted exclude each other on any store whose uniqueness constraints hold.
-Proposition is held. +
+Proposition is held.
 
-Proposition is contradicted. +
+Proposition is contradicted.
 
 Proposition is of Fact Type.
   Each Proposition is of at most one Fact Type.

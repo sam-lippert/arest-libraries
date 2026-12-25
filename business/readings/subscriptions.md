@@ -76,7 +76,8 @@ Offering gives trial- Day Count.
   Each Offering gives at most one trial- Day Count.
 Subscription trial starts.
 ### A trial the business gives by hand, on request: beyond the one an account starts itself, and of whatever length it says.
-Subscription trial is given by the business. +
+### Asserted, or derived where an application's rule says when it is.
+Subscription trial is given by the business.
 ### Stated by the biller, or derived from the start and the trial days the offering gives. A trial of an offering that
 ### gives trial days ends by them, unless the business moved its end: then the biller states another date, which stands.
 Subscription has trial-end- Date. +
