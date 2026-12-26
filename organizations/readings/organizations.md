@@ -102,6 +102,8 @@ Domain has Access.
 User accesses Domain. +
 App navigates Domain. +
 App displays Object Type. +
+App leads to Object Type. *
+App lists Object Type. *
 
 App extends App.
 
@@ -140,5 +142,9 @@ No Domain may cycle back to itself via one or more traversals through Domain dep
      belongs to a Domain the way every Function does (core.md); an app may assert more. Only an entity type is displayed:
      a value has no identity, so a value type is never a collection. -->
 + App displays Object Type if App navigates Domain and Object Type belongs to that Domain and that Object Type is of Object Kind 'entity'.
+<!-- Of the object types an app displays, one that is a child of another of them (core.md) is led to from it, and the
+     rest are what the app lists: the collections it starts with. -->
+* App leads to Object Type1 iff that App displays Object Type1 and Object Type1 is child of some Object Type2 and that App displays that Object Type2.
+* App lists Object Type iff that App displays that Object Type and it is not true that that App leads to that Object Type.
 <!-- An app that displays an object type is rendered by the layer generator. -->
 + App uses Generator 'ilayer' if App displays some Object Type.
