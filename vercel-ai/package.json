@@ -1,0 +1,9 @@
+{
+  "name": "arest-connector-vercel-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Connector: the Vercel AI SDK (npm: ai) core surface and @ai-sdk provider model factories, and its React UI surface (@ai-sdk/react, AI Elements), bound as Predicates by Module Path and Symbol Name.",
+  "kind": "connector",
+  "keywords": ["arest", "forml2", "connector", "vercel", "ai-sdk"],
+  "license": "MIT"
+}

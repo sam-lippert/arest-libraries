@@ -1,0 +1,9 @@
+{
+  "name": "arest-connector-sql-dialects",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Connector: the vendor SQL type for each SQL Value Type per SQL Dialect (SQLite, PostgreSQL, MySQL, SQL Server, Oracle, Db2, ClickHouse).",
+  "kind": "connector",
+  "keywords": ["arest", "forml2", "connector", "sql"],
+  "license": "MIT"
+}

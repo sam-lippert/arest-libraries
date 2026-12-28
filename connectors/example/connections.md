@@ -12,6 +12,10 @@ Federation 'example-mail' has Header 'Authorization' with Header Value 'Bearer'.
 Federation 'example-mail' authenticates with Header 'Authorization'.
 Federation 'example-mail' has Kind 'rest'.
 
+### What an application adds to a connector of the library: here the address of its own ClickHouse service, which
+### the library leaves to it. The address is made up.
+Federation 'clickhouse' has URL 'https://clickhouse.example.com:8443'.
+
 ### What is read from it: the list of what was sent, a Sent Mail a row.
 Source 'example-sent' has URL 'https://api.mail.example.com'.
 Source 'example-sent' uses Connector 'listExampleSent'.

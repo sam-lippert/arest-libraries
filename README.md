@@ -10,11 +10,14 @@ application names the ones it needs as dependencies, and its readings go on from
 | [organizations](organizations) | Organizations, the Apps they have, and what an organization may do |
 | [identity](identity) | A User's profile and the sessions they log in to |
 | [business](business) | Offerings, customers, receivables, subscriptions, usage, a ledger and cost attribution |
-| [connectors](connectors) | What connectors to common services share, and the interface a mail connector fills |
+| [connectors](connectors) | How common services are called (Claude, ClickHouse, GitHub, Gmail, PostHog, Resend, Slack, Stripe), and the interface a mail connector fills |
+| [sql-dialects](sql-dialects) | The vendor SQL type for each SQL value type, per dialect (SQLite, PostgreSQL, MySQL, SQL Server, Oracle, Db2, ClickHouse) |
+| [vercel-ai](vercel-ai) | The Vercel AI SDK's core and React surfaces, bound as predicates by module path and symbol name |
 
-A library is a schema: object types, fact types, constraints, derivation rules and defaults. It holds no facts of an
-application. Where a library has an `example` folder, that is an application of its own, so nothing that uses the library
-takes its facts over.
+A library is a schema: object types, fact types, constraints, derivation rules and defaults. The connector libraries
+also say what a service or a vendor says of itself: the address a service is called at and the headers it takes, a
+dialect's types, an SDK's symbols. No library holds a fact of an application, and none holds a secret. Where a library
+has an `example` folder, that is an application of its own, so nothing that uses the library takes its facts over.
 
 ## Using one
 
