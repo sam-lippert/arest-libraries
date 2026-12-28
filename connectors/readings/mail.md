@@ -1,7 +1,7 @@
 # Mail
 
 ### THE MAIL CONNECTOR INTERFACE. What any mail connector says of the mail it reads, whichever service or store holds
-### it: a mail service's API (Resend's list of what it sent, connectors.md) or a mail store on disk read through a
+### it: a mail service's API (Resend's list of what it sent, resend.md) or a mail store on disk read through a
 ### Fetcher (an application's own mailbox folders). A connector fills these fact types from its own source and keeps what only
 ### it has, such as a service's own id for a mail, in its own readings beside its Function. An app says what a mail is
 ### to it: a Sent Mail is not a Message, since a Message is correspondence and is an app's.
@@ -16,6 +16,7 @@ Sent Mail(.id) is an entity type.
 
 ## Value Types
 
+Email Address is a value type.
 Subject is a value type.
 Internet Message Id is a value type.
 Delivery Event is a value type.
