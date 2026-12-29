@@ -103,7 +103,8 @@ User accesses Domain. +
 App navigates Domain. +
 App displays Object Type. +
 App leads to Object Type. *
-App lists Object Type. *
+App lists Object Type. +
+App lists Object Type in Position.
 
 App extends App.
 
@@ -114,6 +115,7 @@ Domain depends on Domain.
 ### The Organizations a User owns go with the User: a deletion takes every fact its subject plays a role in.
 
 Each App, App combination occurs at most once in the population of App extends App.
+For each App and Object Type, that App lists that Object Type in at most one Position.
 Each Domain, Domain combination occurs at most once in the population of Domain depends on Domain.
 
 ## Ring Constraints
@@ -143,8 +145,11 @@ No Domain may cycle back to itself via one or more traversals through Domain dep
      a value has no identity, so a value type is never a collection. -->
 + App displays Object Type if App navigates Domain and Object Type belongs to that Domain and that Object Type is of Object Kind 'entity'.
 <!-- Of the object types an app displays, one that is a child of another of them (core.md) is led to from it, and the
-     rest are what the app lists: the collections it starts with. -->
+     rest are what the app lists: the collections it starts with. An app may say of one that is led to that it lists
+     it too, and in which Position: a list that people work from stands at the start, wherever else its entries are
+     found. The lists that have a Position stand in its order, and the others after them by name. -->
 * App leads to Object Type1 iff that App displays Object Type1 and Object Type1 is child of some Object Type2 and that App displays that Object Type2.
-* App lists Object Type iff that App displays that Object Type and it is not true that that App leads to that Object Type.
++ App lists Object Type if that App displays that Object Type and it is not true that that App leads to that Object Type.
++ App lists Object Type if that App lists that Object Type in some Position.
 <!-- An app that displays an object type is rendered by the layer generator. -->
 + App uses Generator 'ilayer' if App displays some Object Type.

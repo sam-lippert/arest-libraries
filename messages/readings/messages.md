@@ -57,3 +57,4 @@ Message has Position.
   Each Message has at most one Position.
 
 For each Chat and Position, at most one Message belongs to that Chat and has that Position.
+For each Chat, message.position values are sequential from 0.
