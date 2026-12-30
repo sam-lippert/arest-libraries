@@ -4,6 +4,9 @@
   "private": true,
   "description": "Organizations and deployed Apps: Organization, App, Generator, navigable Domains, and authorization granted to an Organization.",
   "kind": "library",
+  "dependencies": {
+    "arest-base": "file:../base"
+  },
   "keywords": ["arest", "forml2", "library", "organizations", "apps"],
   "license": "MIT"
 }

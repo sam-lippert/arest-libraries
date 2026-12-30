@@ -1,8 +1,9 @@
 # AREST Organizations: Access Control
 
+<!-- Organization, and the Slug that identifies it, are the base library's. -->
+
 ## Entity Types
 
-Organization(.Slug) is an entity type.
 App(.Slug) is an entity type.
 Domain(.Slug) is an entity type.
 Federation(.Name) is an entity type.
@@ -12,7 +13,6 @@ Generator(.Name) is an entity type.
 
 ## Value Types
 
-Slug is a value type.
 Email is a value type.
 Access is a value type.
   The possible values of Access are 'private', 'public'.
