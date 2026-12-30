@@ -1,7 +1,7 @@
 {
   "name": "arest-business",
   "version": "0.1.0",
-  "description": "Business universals as FORML 2 readings, for any business to compose: money and billing periods; offerings and their prices; customers and billing accounts; receivables (invoices, credit notes, payments, refunds, collection); subscriptions; usage metering; a double-entry ledger; and cost attribution from supplier bills through cost objects to the offerings a business sells.",
+  "description": "Business universals as FORML 2 readings, for any business to compose: money and billing periods; offerings and their prices; customers and billing accounts; what customers ask; the issues and tasks that come of it, the decisions made and the roles that do the work; receivables (invoices, credit notes, payments, refunds, collection); subscriptions; usage metering; a double-entry ledger; and cost attribution from supplier bills through cost objects to the offerings a business sells.",
   "kind": "library",
   "keywords": [
     "arest",
@@ -13,7 +13,10 @@
     "receivables",
     "subscriptions",
     "usage-metering",
-    "ledger"
+    "ledger",
+    "requests",
+    "tasks",
+    "decisions"
   ],
   "license": "MIT"
 }
