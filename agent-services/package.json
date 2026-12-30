@@ -1,0 +1,13 @@
+{
+  "name": "arest-agent-services",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The services that an Agent's model runs on, one call each: Claude and OpenAI. A call is filled from the Agent, its Chat and the Messages (arest-agents), and its answer is the next Message of the Chat.",
+  "kind": "library",
+  "dependencies": {
+    "arest-agents": "file:../agents",
+    "arest-connectors": "file:../connectors"
+  },
+  "keywords": ["arest", "forml2", "library", "agents", "claude", "openai"],
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "arest-agent-services-example",
+  "version": "0.1.0",
+  "private": true,
+  "kind": "app",
+  "description": "An example application over arest-agent-services: a made-up shop with two agents, one on Claude and one on an OpenAI model.",
+  "dependencies": {
+    "arest-agent-services": "file:.."
+  },
+  "license": "MIT"
+}

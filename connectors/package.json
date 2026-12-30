@@ -2,7 +2,7 @@
   "name": "arest-connectors",
   "version": "0.1.0",
   "private": true,
-  "description": "Connectors to common services: how Claude, ClickHouse, GitHub, Gmail, PostHog, Resend, Slack and Stripe are called, the interface a mail connector fills, and the object types a service's documents are. No secret and no application's own values; example/ shows what an application adds.",
+  "description": "Connectors to common services: how Claude, ClickHouse, GitHub, Gmail, OpenAI, PostHog, Resend, Slack and Stripe are called, the interface a mail connector fills, and the object types a service's documents are. No secret and no application's own values; example/ shows what an application adds.",
   "kind": "library",
   "keywords": [
     "arest",
