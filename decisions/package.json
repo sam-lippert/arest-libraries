@@ -1,0 +1,12 @@
+{
+  "name": "arest-decisions",
+  "version": "0.1.0",
+  "description": "How a decision is reached, as FORML 2 readings for any business to compose: what stands to be decided and the ways it can go; the scenarios that try each way against what others may do; values given in words where nobody knows the odds; experts who try to contradict them; what is recommended; and what came of it.",
+  "kind": "library",
+  "dependencies": {
+    "arest-business": "file:../business",
+    "arest-organizations": "file:../organizations"
+  },
+  "keywords": ["arest", "forml2", "library", "decisions", "scenarios", "planning"],
+  "license": "MIT"
+}

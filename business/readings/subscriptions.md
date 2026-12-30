@@ -97,7 +97,7 @@ Subscription has paid- Invoice. ++
 Subscription has failed- Invoice. ++
 Subscription is delinquent. *
 ### Past due: a payment for an invoice of it failed and that invoice is not settled. It is said of the subscription
-### beside its machine, not as a status the machine would come back from (c-2026-11-27-dont-loop).
+### beside its machine, not as a status the machine would come back from.
 Subscription is past due. *
 ### Started and not ended.
 Subscription is in force. *

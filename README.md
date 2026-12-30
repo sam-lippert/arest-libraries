@@ -10,6 +10,7 @@ application names the ones it needs as dependencies, and its readings go on from
 | [organizations](organizations) | Organizations, the Apps they have, and what an organization may do |
 | [identity](identity) | A User's profile and the sessions they log in to |
 | [business](business) | Offerings, customers, receivables, subscriptions, usage, a ledger and cost attribution; customer requests, issues, tasks, decisions and roles |
+| [decisions](decisions) | How a decision is reached: the choice and the ways it can go, scenarios tried before it, what experts say against them, what is recommended, and what came of it |
 | [connectors](connectors) | How common services are called (Claude, ClickHouse, GitHub, Gmail, PostHog, Resend, Slack, Stripe), and the interface a mail connector fills |
 | [sql-dialects](sql-dialects) | The vendor SQL type for each SQL value type, per dialect (SQLite, PostgreSQL, MySQL, SQL Server, Oracle, Db2, ClickHouse) |
 | [vercel-ai](vercel-ai) | The Vercel AI SDK's core and React surfaces, bound as predicates by module path and symbol name |

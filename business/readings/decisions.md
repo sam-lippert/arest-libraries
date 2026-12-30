@@ -1,7 +1,7 @@
 # Decisions
 
 ### What has been decided, who decided it, when and why. A decision may settle an issue. It is not rewritten: another replaces it, and the one replaced is no longer in force. How a
-### decision is reached, by weighing alternatives or by asking an expert, is not said here.
+### decision is reached, by trying alternatives and asking experts, is said by the decisions library (arest-decisions).
 
 ## Cross-domain References
 
