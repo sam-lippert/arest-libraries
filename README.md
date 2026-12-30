@@ -5,6 +5,7 @@ application names the ones it needs as dependencies, and its readings go on from
 
 | Library | What it says |
 | --- | --- |
+| [base](base) | A person, an organization, a country, a state and a vehicle, each declared once with what identifies it |
 | [messages](messages) | Messaging, even between two people: a Message, its body, its Chat and its position there |
 | [agents](agents) | Agents, their definitions and models, the chats they use, and what a message commits a store to |
 | [agent-services](agent-services) | The services an agent's model runs on (Claude, OpenAI): a call filled from the Agent, its Chat and the Messages, whose answer is the chat's next message |

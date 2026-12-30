@@ -1,0 +1,8 @@
+{
+  "name": "arest-base",
+  "version": "0.1.0",
+  "description": "The things that many packages speak of, each declared once: a person, an organization, a country, a state, a vehicle, and what identifies each.",
+  "kind": "library",
+  "keywords": ["arest", "forml2", "library", "vocabulary"],
+  "license": "MIT"
+}
