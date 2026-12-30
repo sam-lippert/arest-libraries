@@ -70,6 +70,12 @@ Agent Definition is granted Tool.
 Tool has Description.
   Each Tool has at most one Description.
 
+# HOW IT WRITES IS ITS OWN. A rule of style, such as how it greets or which dialect it speaks, is a Constraint of
+# the definition that writes under it. Whatever an agent of that definition writes is held to it, and what another
+# writes is not. A rule of the business holds whoever writes, and is no fact of an agent.
+Agent Definition writes under Constraint.
+  Each Agent Definition, Constraint combination occurs at most once in the population of Agent Definition writes under Constraint.
+
 # Caching is not a fact of the definition: a hosted agent's provider caches the
 # repeated prefix of every run itself (tools, then prompt, then history), so
 # what the model can say is the condition for a hit, a judged rule below: the
