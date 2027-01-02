@@ -9,9 +9,12 @@
 
        Message 'm2' is elementarized.                        The event: CSDP step 1 has read it.
        Message 'm2' is elementarized by Agent 'a'.           Who read it.
-       Message 'm2' asserts Proposition 'F:1=x|2=y'.         A claim or an instruction, in the spelling of
-                                                             the row that would make it true; held or
-                                                             contradicted against the store.
+       Message 'm2' asserts Proposition 'Plan ''Starter'' costs Monthly Price ''29''.'
+                                                             A claim or an instruction: the sentence that
+                                                             says it, in the words of a reading. A
+                                                             Proposition is the metamodel's, and says of
+                                                             itself whether the store holds it or
+                                                             contradicts it.
        Message 'm2' asks about Fact Type 'F'.
        Message 'm2' requests Requested Action '...'.
        Message 'm2' proposes Schema Design 'sd'.             A rule or new vocabulary is a readings change:
